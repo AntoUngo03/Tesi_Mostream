@@ -1,0 +1,98 @@
+== start 2026-11-25T11:38:07+00:00 Mojo 1.1.0 (8189361e)
+== 1. matrice integrazione
+matrice exit=0
+PASS: 288 integration configurations across 4 backends (vyukov, rigtorp, tsigas, wcq)
+== 2. stress runtime
+Imported from /home/ungolo/mostream-tsigas-wcq/Tests/test_runtime_queue.mojo:8:
+Imported from ./MoStream/__init__.mojo:19:
+Imported from ./MoStream/pipeline.mojo:19:
+Imported from ./MoStream/communication_queue.mojo:20:
+Imported from ./MoStream/MPMC_queue_wcq_indexed.mojo:29:
+./MoStream/MPMC_queue_wcq.mojo:47:60: warning: 'UnsafePointer' is deprecated, use 'Pointer' instead
+    external_call["mostream_wcq_load2", NoneType](address, UnsafePointer(to=entry), UnsafePointer(to=note))
+                                                           ^~~~~~~~~~~~~
+                                                           Pointer
+<unknown>:0: note: 'UnsafePointer' declared here
+Imported from /home/ungolo/mostream-tsigas-wcq/Tests/test_runtime_queue.mojo:8:
+Imported from ./MoStream/__init__.mojo:19:
+Imported from ./MoStream/pipeline.mojo:19:
+Imported from ./MoStream/communication_queue.mojo:20:
+Imported from ./MoStream/MPMC_queue_wcq_indexed.mojo:29:
+./MoStream/MPMC_queue_wcq.mojo:47:85: warning: 'UnsafePointer' is deprecated, use 'Pointer' instead
+    external_call["mostream_wcq_load2", NoneType](address, UnsafePointer(to=entry), UnsafePointer(to=note))
+                                                                                    ^~~~~~~~~~~~~
+                                                                                    Pointer
+<unknown>:0: note: 'UnsafePointer' declared here
+Imported from /home/ungolo/mostream-tsigas-wcq/Tests/test_runtime_queue.mojo:8:
+Imported from ./MoStream/__init__.mojo:19:
+Imported from ./MoStream/pipeline.mojo:19:
+Imported from ./MoStream/communication_queue.mojo:20:
+Imported from ./MoStream/MPMC_queue_wcq_indexed.mojo:29:
+./MoStream/MPMC_queue_wcq.mojo:47:60: warning: 'UnsafePointer' is deprecated, use 'Pointer' instead
+    external_call["mostream_wcq_load2", NoneType](address, UnsafePointer(to=entry), UnsafePointer(to=note))
+                                                           ^~~~~~~~~~~~~
+                                                           Pointer
+<unknown>:0: note: 'UnsafePointer' declared here
+Imported from /home/ungolo/mostream-tsigas-wcq/Tests/test_runtime_queue.mojo:8:
+Imported from ./MoStream/__init__.mojo:19:
+Imported from ./MoStream/pipeline.mojo:19:
+Imported from ./MoStream/communication_queue.mojo:20:
+Imported from ./MoStream/MPMC_queue_wcq_indexed.mojo:29:
+./MoStream/MPMC_queue_wcq.mojo:47:85: warning: 'UnsafePointer' is deprecated, use 'Pointer' instead
+    external_call["mostream_wcq_load2", NoneType](address, UnsafePointer(to=entry), UnsafePointer(to=note))
+                                                                                    ^~~~~~~~~~~~~
+                                                                                    Pointer
+<unknown>:0: note: 'UnsafePointer' declared here
+stress runtime failures=0/80
+== 3. stress Tsigas di base
+ring 4 values 1200000 lost 1 duplicated 0 out_of_range 1
+ring 4 np 4: timeout/crash
+ring 4 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 4 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 4 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 4 np 8: timeout/crash
+ring 4 np 8: timeout/crash
+ring 4 np 8: timeout/crash
+ring 4 np 8: timeout/crash
+ring 4 np 8: timeout/crash
+ring 8 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 8 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 8 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 8 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 8 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 8 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 8 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 8 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 8 values 2400000 lost 1 duplicated 1 out_of_range 0
+ring 8 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 16 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 16 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 16 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 16 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 16 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 16 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 16 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 16 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 16 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 16 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 64 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 64 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 64 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 64 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 64 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 64 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 64 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 64 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 64 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 64 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 1024 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 1024 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 1024 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 1024 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 1024 values 1200000 lost 0 duplicated 0 out_of_range 0
+ring 1024 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 1024 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 1024 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 1024 values 2400000 lost 0 duplicated 0 out_of_range 0
+ring 1024 values 2400000 lost 0 duplicated 0 out_of_range 0
+== end 2026-11-25T11:49:03+00:00

@@ -121,12 +121,13 @@ struct Pipeline[*Ts: NodeTrait]:
             var nc = self.nodes[idx+1].parallelism()
             out_comm = unsafe_alloc[Communicator[Self.Ts[idx].StageT.OutType, True]](1)
             out_comm.unsafe_write(Communicator[Self.Ts[idx].StageT.OutType, True](pN=np, cN=nc, queue_size=self.queue_size))
-        for _ in range(0, np): 
+        for replica in range(0, np):
             var core_id = self.coreslist.get_next_core_id()
             var task = executor_task[idx, length](self.nodes[idx],
                                                   in_comm,
                                                   out_comm,
-                                                  core_id)
+                                                  core_id,
+                                                  replica)
             tg.create_task(task^)
         comptime if idx + 1 < Self.N:
             self._run_from[idx + 1, length, Self.Ts[idx].StageT.OutType](tg, out_comm)
@@ -169,8 +170,8 @@ struct Pipeline[*Ts: NodeTrait]:
             out_comm = unsafe_alloc[Communicator[Self.Ts[idx].StageT.OutType]](1)
             out_comm.unsafe_write(Communicator[Self.Ts[idx].StageT.OutType](pN=np, cN=nc, queue_size=self.queue_size))
         var in_c = rebind[Pointer[Communicator[Self.Ts[idx].StageT.InType], MutUntrackedOrigin]](in_comm)
-        for _ in range(0, self.nodes[idx].parallelism()):
-            self.nodes[idx].add_actor(Actor[Self.Ts[idx].StageT](stage=self.nodes[idx].make_stage(), in_comm=in_c, out_comm=out_comm))
+        for replica in range(0, self.nodes[idx].parallelism()):
+            self.nodes[idx].add_actor(Actor[Self.Ts[idx].StageT](stage=self.nodes[idx].make_stage(), in_comm=in_c, out_comm=out_comm, replica=replica))
         comptime if idx + 1 < Self.N:
             self._run_cooperative_from[idx + 1, length, Self.Ts[idx].StageT.OutType](out_comm)
 
@@ -190,8 +191,8 @@ struct Pipeline[*Ts: NodeTrait]:
         var in_comm = Pointer[Communicator[Self.Ts[0].StageT.InType], MutUntrackedOrigin].unsafe_dangling()
         var out_comm = unsafe_alloc[Communicator[Self.Ts[0].StageT.OutType]](1)
         out_comm.unsafe_write(Communicator[Self.Ts[0].StageT.OutType](pN=self.nodes[0].parallelism(), cN=self.nodes[1].parallelism(), queue_size=self.queue_size))
-        for _ in range(0, self.nodes[0].parallelism()):
-            self.nodes[0].add_actor(Actor[Self.Ts[0].StageT](stage=self.nodes[0].make_stage(), in_comm=in_comm, out_comm=out_comm))
+        for replica in range(0, self.nodes[0].parallelism()):
+            self.nodes[0].add_actor(Actor[Self.Ts[0].StageT](stage=self.nodes[0].make_stage(), in_comm=in_comm, out_comm=out_comm, replica=replica))
         self._run_cooperative_from[1, Self.N](out_comm)
         print_cyan_color("{MoStream} Starting pipeline execution with " + String(Self.N) + " stages and total parallelism of " + String(self.getNumNodes()) + " nodes")
         print_cyan_color("{MoStream} Cooperative MoStream runtime is used with " + String(n_workers) + " threads")

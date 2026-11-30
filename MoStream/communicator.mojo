@@ -14,8 +14,11 @@
 # ===------------------------------------------------------------------------=== #
 
 # Wrapper della coda scelta in compilazione (Vyukov di default, Rigtorp con -D MOSTREAM_RIGTORP=1,
+# Tsigas–Zhang con -D MOSTREAM_TSIGAS=1, wCQ con -D MOSTREAM_WCQ=1,
 # SPSC FastFlow con -D MOSTREAM_SPSC=1, valida solo su canali 1:1).
-from MoStream.communication_queue import CommunicationQueue, USE_SPSC
+from MoStream.communication_queue import CommunicationQueue, USE_SPSC, USE_WCQ
+# abort interrompe il programma se un identificatore di replica è fuori intervallo (solo wCQ).
+from std.os import abort
 # Optional rappresenta un valore che può esserci oppure no (usato da try_push/try_pop).
 from std.collections import Optional
 # size_of restituisce la dimensione in byte di un tipo (importato, non usato in questo file).
@@ -78,6 +81,16 @@ struct MessageWrapper[T: MessageTrait](Copyable):
 #     Nessun dato perso, nessun ticket senza elemento, nessun consumatore in
 #     attesa per sempre.
 #     In questa modalità i consumatori non devono usare try_pop().
+#
+# Identità dei partecipanti (necessaria per wCQ, ignorata dagli altri backend):
+#   push/try_push/producer_finished ricevono `producer`, l'indice di replica del
+#   produttore in [0, prodNum); pop/try_pop ricevono `consumer`, l'indice di replica
+#   del consumatore in [0, consNum). Il Communicator li converte nel tid della coda:
+#   tid = producer per i produttori, tid = prodNum + consumer per i consumatori,
+#   così ogni replica di ciascun lato ha un tid esclusivo. Due operazioni
+#   contemporanee non devono mai usare lo stesso indice sullo stesso lato.
+#   Gli overload senza indice restano per il codice esterno al runtime e sono
+#   rifiutati in compilazione con wCQ.
 struct Communicator[T: MessageTrait, explicit_eos: Bool = False](Movable):
     # Puntatore alla coda condivisa fra produttori e consumatori, allocata sullo heap.
     var queue: Pointer[CommunicationQueue[MessageWrapper[Self.T]], MutUntrackedOrigin]
@@ -104,7 +117,8 @@ struct Communicator[T: MessageTrait, explicit_eos: Bool = False](Movable):
         # Alloca sullo heap lo spazio per una coda.
         self.queue = unsafe_alloc[CommunicationQueue[MessageWrapper[Self.T]]](1)
         # Costruisce la coda nello spazio appena allocato.
-        self.queue.unsafe_write(CommunicationQueue[MessageWrapper[Self.T]](size=queue_size))
+        # Con wCQ ogni produttore e ogni consumatore ha un tid proprio.
+        self.queue.unsafe_write(CommunicationQueue[MessageWrapper[Self.T]](size=queue_size, num_threads=max(1, pN + cN)))
         # Memorizza il numero di produttori.
         self.prodNum = pN
         # Memorizza il numero di consumatori (serve anche per sapere quanti EOS inviare).
@@ -141,7 +155,8 @@ struct Communicator[T: MessageTrait, explicit_eos: Bool = False](Movable):
                     raise Error("error in Communicator()")
                 # Inserisce un EOS per ogni consumatore.
                 for _ in range(cN):
-                    self.queue[].push(MessageWrapper[Self.T](eos=True))
+                    # Costruzione: nessun altro partecipante è attivo, il tid 0 è libero.
+                    self.queue[].push(MessageWrapper[Self.T](eos=True), 0)
 
     # Costruttore di spostamento: trasferisce i puntatori senza copiare le strutture.
     def __init__(out self, *, deinit move: Self):
@@ -183,8 +198,29 @@ struct Communicator[T: MessageTrait, explicit_eos: Bool = False](Movable):
         # ACQUIRE: chi vede il flag a 1 vede anche tutti i push fatti prima della chiusura.
         return self.closed[].load[ordering=Ordering.ACQUIRE]() == Int64(1)
 
+    # Conversione dell'indice di replica nel tid della coda, con controllo per wCQ:
+    # un tid fuori intervallo o condiviso corromperebbe i descrittori senza errori.
+    @always_inline
+    def _producer_tid(self, producer: Int) -> Int:
+        comptime if USE_WCQ:
+            if producer < 0 or producer >= self.prodNum:
+                abort("{MoStream} Communicator: producer index out of range")
+        return producer
+
+    @always_inline
+    def _consumer_tid(self, consumer: Int) -> Int:
+        comptime if USE_WCQ:
+            if consumer < 0 or consumer >= self.consNum:
+                abort("{MoStream} Communicator: consumer index out of range")
+        return self.prodNum + consumer
+
     # Chiamata da ogni produttore quando ha finito di inviare dati.
     def producer_finished(mut self):
+        comptime assert not USE_WCQ, "{MoStream} Assert: with MOSTREAM_WCQ use producer_finished(producer)!"
+        self.producer_finished(0)
+
+    # Come sopra, indicando l'indice di replica del produttore (usato per gli EOS).
+    def producer_finished(mut self, producer: Int):
         # Decrementa atomicamente i produttori attivi e legge il valore precedente.
         # ACQUIRE_RELEASE: i push di questo produttore sono visibili a chi decrementa
         # dopo, e l'ultimo produttore vede i push di tutti gli altri.
@@ -201,7 +237,7 @@ struct Communicator[T: MessageTrait, explicit_eos: Bool = False](Movable):
                 # inserisce un EOS per ogni consumatore;
                 for _ in range(self.consNum):
                     # push bloccante: se la coda è piena aspetta che i consumatori la svuotino.
-                    self.queue[].push(MessageWrapper[Self.T](eos=True))
+                    self.queue[].push(MessageWrapper[Self.T](eos=True), self._producer_tid(producer))
 
     # Chiamata da ogni consumatore dopo aver ricevuto l'EOS: vero solo per l'ultimo,
     # che a quel punto può distruggere il communicator in sicurezza.
@@ -212,34 +248,51 @@ struct Communicator[T: MessageTrait, explicit_eos: Bool = False](Movable):
         return old_count == Int64(1)
 
     # push: inserisce un messaggio, aspettando se la coda è piena (push bloccante della coda).
-    def push(mut self, var msg: MessageWrapper[Self.T]):
+    def push(mut self, var msg: MessageWrapper[Self.T], producer: Int):
         # Sposta (^) il messaggio nella coda; per Rigtorp il push usa un fetch_add.
-        _ = self.queue[].push(msg^)
+        self.queue[].push(msg^, self._producer_tid(producer))
+
+    def push(mut self, var msg: MessageWrapper[Self.T]):
+        comptime assert not USE_WCQ, "{MoStream} Assert: with MOSTREAM_WCQ use push(msg, producer)!"
+        self.push(msg^, 0)
 
     # try_push: prova a inserire senza aspettare. Restituisce None se il messaggio
     # è stato inserito, oppure il messaggio stesso se la coda è piena.
     # Usato dal runtime cooperativo.
-    def try_push(mut self, var msg: MessageWrapper[Self.T]) -> Optional[MessageWrapper[Self.T]]:
+    def try_push(mut self, var msg: MessageWrapper[Self.T], producer: Int) -> Optional[MessageWrapper[Self.T]]:
         # Inoltra il tentativo alla coda.
-        return self.queue[].try_push(msg^)
+        return self.queue[].try_push(msg^, self._producer_tid(producer))
+
+    def try_push(mut self, var msg: MessageWrapper[Self.T]) -> Optional[MessageWrapper[Self.T]]:
+        comptime assert not USE_WCQ, "{MoStream} Assert: with MOSTREAM_WCQ use try_push(msg, producer)!"
+        return self.try_push(msg^, 0)
 
     # pop: estrae un messaggio, aspettando finché ce n'è uno (pop bloccante della
     # coda; per Rigtorp: ticket con fetch_add). L'EOS arriva come un messaggio.
     # Esiste solo con explicit_eos = True (runtime standard): senza EOS in coda un
     # pop bloccante non terminerebbe mai a fine stream. Il runtime cooperativo usa
     # soltanto try_pop().
-    def pop(mut self) -> MessageWrapper[Self.T]:
+    def pop(mut self, consumer: Int) -> MessageWrapper[Self.T]:
         # Errore di compilazione se chiamato su un Communicator senza EOS espliciti.
         comptime assert Self.explicit_eos, "{MoStream} Assert: Communicator.pop() requires explicit_eos=True (use try_pop() otherwise)!"
         # Pop bloccante della coda.
-        return self.queue[].pop()
+        return self.queue[].pop(self._consumer_tid(consumer))
+
+    def pop(mut self) -> MessageWrapper[Self.T]:
+        comptime assert not USE_WCQ, "{MoStream} Assert: with MOSTREAM_WCQ use pop(consumer)!"
+        return self.pop(0)
 
     # try_pop: prova a estrarre senza aspettare. Restituisce None se in questo
     # momento non c'è nulla, oppure un messaggio (anche un EOS se il canale è chiuso).
     # Usato dal runtime cooperativo (explicit_eos = False).
     def try_pop(mut self) -> Optional[MessageWrapper[Self.T]]:
+        comptime assert not USE_WCQ, "{MoStream} Assert: with MOSTREAM_WCQ use try_pop(consumer)!"
+        return self.try_pop(0)
+
+    def try_pop(mut self, consumer: Int) -> Optional[MessageWrapper[Self.T]]:
+        var tid = self._consumer_tid(consumer)
         # Primo tentativo di estrazione dalla coda.
-        var maybe_msg = self.queue[].try_pop()
+        var maybe_msg = self.queue[].try_pop(tid)
         # Se ha trovato un messaggio
         if maybe_msg:
             # lo restituisce.
@@ -250,7 +303,7 @@ struct Communicator[T: MessageTrait, explicit_eos: Bool = False](Movable):
             return None
         # Il canale è chiuso: ricontrolla la coda, perché un messaggio inserito
         # appena prima della chiusura potrebbe essere arrivato dopo il primo tentativo.
-        maybe_msg = self.queue[].try_pop()
+        maybe_msg = self.queue[].try_pop(tid)
         # Se ora c'è un messaggio
         if maybe_msg:
             # lo restituisce.

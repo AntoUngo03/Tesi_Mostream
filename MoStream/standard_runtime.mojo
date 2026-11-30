@@ -24,7 +24,9 @@ from std.sys.terminate import exit
 from std.ffi import OwnedDLHandle, c_int
 
 # Executor_task: the function that will be run by each task of the pipeline,
-#   executing the logic of a stage and communicates with the other stages through the Communicators
+#   executing the logic of a stage and communicates with the other stages through the Communicators.
+#   replica is the index of this task among the replicas of its node: it identifies the task as
+#   consumer of inComm and as producer of outComm (required by the wCQ backend)
 async def executor_task[NodeT: NodeTrait,
                  In: MessageTrait,
                  Out: MessageTrait, //,
@@ -33,19 +35,20 @@ async def executor_task[NodeT: NodeTrait,
                  (mut node: NodeT,
                  inComm: Pointer[mut=True, Communicator[In, True], MutUntrackedOrigin],
                  outComm: Pointer[mut=True, Communicator[Out, True], MutUntrackedOrigin],
-                 core_id: Int):
+                 core_id: Int,
+                 replica: Int):
     try:
         var s = node.make_stage() # create a copy of the stage executed by this task
         # pinning of the underlying thread if pinning is enabled
         _ = pin_thread_to_cpu(core_id)
         comptime if NodeT.StageT.kind == StageKind.SOURCE:
-            execute_source[NodeT.StageT, In, Out](s, inComm, outComm)
+            execute_source[NodeT.StageT, In, Out](s, inComm, outComm, replica)
         elif NodeT.StageT.kind == StageKind.SINK:
-            execute_sink[NodeT.StageT, In, Out](s, inComm, outComm)
+            execute_sink[NodeT.StageT, In, Out](s, inComm, outComm, replica)
         elif NodeT.StageT.kind == StageKind.TRANSFORM:
-            execute_transform[NodeT.StageT, In, Out](s, inComm, outComm)
+            execute_transform[NodeT.StageT, In, Out](s, inComm, outComm, replica)
         elif NodeT.StageT.kind == StageKind.TRANSFORM_MANY:
-            execute_transform_many[NodeT.StageT, In, Out](s, inComm, outComm)
+            execute_transform_many[NodeT.StageT, In, Out](s, inComm, outComm, replica)
         else:
             print_red_color("{MoStream} Error: " + String("stage ") + String(NodeT.StageT.name) + String(" has an undefined kind!"))
             raise Error("error in executor_task()")
@@ -59,16 +62,17 @@ def execute_source[Stage: StageTrait,
                   Out: MessageTrait]
                   (mut s: Stage,
                   inComm: Pointer[mut=True, Communicator[In, True], MutUntrackedOrigin],
-                  outComm: Pointer[mut=True, Communicator[Out, True], MutUntrackedOrigin]) raises:
+                  outComm: Pointer[mut=True, Communicator[Out, True], MutUntrackedOrigin],
+                  replica: Int) raises:
     var end_of_stream = False
     while (not end_of_stream):
         var output = s.next_element()
         if output == None:
             end_of_stream = True
-            outComm[].producer_finished()
+            outComm[].producer_finished(replica)
             s.received_eos()
         else:
-            outComm[].push(MessageWrapper[Out](data = rebind[Optional[Out]](output).take(), eos = False))
+            outComm[].push(MessageWrapper[Out](data = rebind[Optional[Out]](output).take(), eos = False), replica)
 
 # Execute_sink: the function that will be run by the task of a SINK stage of the pipeline
 def execute_sink[Stage: StageTrait,
@@ -76,10 +80,11 @@ def execute_sink[Stage: StageTrait,
                 Out: MessageTrait]
                 (mut s: Stage,
                 inComm: Pointer[mut=True, Communicator[In, True], MutUntrackedOrigin],
-                outComm: Pointer[mut=True, Communicator[Out, True], MutUntrackedOrigin]) raises:
+                outComm: Pointer[mut=True, Communicator[Out, True], MutUntrackedOrigin],
+                replica: Int) raises:
     var end_of_stream = False
     while (not end_of_stream):
-        var input = inComm[].pop()
+        var input = inComm[].pop(replica)
         if input.eos:
             end_of_stream = True
             s.received_eos()
@@ -96,18 +101,19 @@ def execute_transform[Stage: StageTrait,
                      Out: MessageTrait]
                      (mut s: Stage,
                      inComm: Pointer[mut=True, Communicator[In, True], MutUntrackedOrigin],
-                     outComm: Pointer[mut=True, Communicator[Out, True], MutUntrackedOrigin]) raises:
+                     outComm: Pointer[mut=True, Communicator[Out, True], MutUntrackedOrigin],
+                     replica: Int) raises:
     var end_of_stream = False
     while (not end_of_stream):
-        var input = inComm[].pop()
+        var input = inComm[].pop(replica)
         if input.eos:
             end_of_stream = True
-            outComm[].producer_finished()
+            outComm[].producer_finished(replica)
             s.received_eos()
         else:
             var output = s.compute(rebind[MessageWrapper[Stage.InType]](input).data.take())
             if (output != None):
-                outComm[].push(MessageWrapper[Out](data = rebind[Optional[Out]](output).take(), eos = False))
+                outComm[].push(MessageWrapper[Out](data = rebind[Optional[Out]](output).take(), eos = False), replica)
     # try to destroy the input communicator
     if (inComm[].check_isDestroyable()):
         inComm.unsafe_deinit_pointee()
@@ -119,14 +125,15 @@ def execute_transform_many[Stage: StageTrait,
                           Out: MessageTrait]
                           (mut s: Stage,
                           inComm: Pointer[mut=True, Communicator[In, True], MutUntrackedOrigin],
-                          outComm: Pointer[mut=True, Communicator[Out, True], MutUntrackedOrigin]) raises:
+                          outComm: Pointer[mut=True, Communicator[Out, True], MutUntrackedOrigin],
+                          replica: Int) raises:
     var end_of_stream = False
-    var e = Emitter(outComm) # standard runtime: output communicator with explicit EOS
+    var e = Emitter(outComm, replica) # standard runtime: output communicator with explicit EOS
     while (not end_of_stream):
-        var input = inComm[].pop()
+        var input = inComm[].pop(replica)
         if input.eos:
             end_of_stream = True
-            outComm[].producer_finished()
+            outComm[].producer_finished(replica)
             s.received_eos()
         else:
             s.compute_many(rebind[MessageWrapper[Stage.InType]](input).data.take(), rebind[Emitter[Stage.OutType]](e))

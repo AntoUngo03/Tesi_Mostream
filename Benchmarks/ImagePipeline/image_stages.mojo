@@ -91,6 +91,7 @@ struct Grayscale(StageTrait):
             i += 1
         self.compute_time_ns += perf_counter_ns() - t0
         self.count += 1
+        _ = input^ # tiene viva input fino a qui
         return out^
 
     # handle received EOS by printing timing stats
@@ -150,6 +151,7 @@ struct GaussianBlur(StageTrait):
                     out.b_ptr().unsafe_offset(y * w + x).unsafe_store(self.border_pixel(input.b_ptr(), x, y, w, h))
             self.compute_time_ns += perf_counter_ns() - t0
             self.count += 1
+            _ = input^ # tiene viva input fino a qui
             return out^
         # process each channel separately — stride-1, 9 vector loads per pixel group
         for ch in range(3):
@@ -193,6 +195,7 @@ struct GaussianBlur(StageTrait):
                 ch_out.unsafe_offset(y * w + w - 1).unsafe_store(self.border_pixel(ch_in, w - 1, y, w, h))
         self.compute_time_ns += perf_counter_ns() - t0
         self.count += 1
+        _ = input^ # tiene viva input fino a qui
         return out^
 
     # handle received EOS by printing timing stats
@@ -290,6 +293,7 @@ struct Sharpen(StageTrait):
         self.sharpen_plane(input.b_ptr(), out.b_ptr(), w, h)
         self.compute_time_ns += perf_counter_ns() - t0
         self.count += 1
+        _ = input^ # tiene viva input fino a qui
         return out^
 
     # handle received EOS by printing timing stats

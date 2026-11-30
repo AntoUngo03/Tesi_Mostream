@@ -1,0 +1,16 @@
+CHECK OK queue=vyukov runtime=std size=16x16 config=1-4-4-4-1 expected=5000 emitted=5000 received=5000 wrong_checksum=0
+CHECK OK queue=vyukov runtime=std size=16x16 config=1-16-16-16-1 expected=5000 emitted=5000 received=5000 wrong_checksum=0
+CHECK OK queue=vyukov runtime=coop size=16x16 config=1-4-4-4-1 expected=5000 emitted=5000 received=5000 wrong_checksum=0
+CHECK OK queue=vyukov runtime=coop size=16x16 config=1-16-16-16-1 expected=5000 emitted=5000 received=5000 wrong_checksum=0
+CHECK OK queue=vyukov runtime=std size=512x512 config=1-4-4-4-1 expected=300 emitted=300 received=300 wrong_checksum=0
+CHECK OK queue=vyukov runtime=std size=512x512 config=1-16-16-16-1 expected=300 emitted=300 received=300 wrong_checksum=0
+CHECK OK queue=vyukov runtime=coop size=512x512 config=1-4-4-4-1 expected=300 emitted=300 received=300 wrong_checksum=0
+CHECK OK queue=vyukov runtime=coop size=512x512 config=1-16-16-16-1 expected=300 emitted=300 received=300 wrong_checksum=0
+CHECK OK queue=rigtorp runtime=std size=16x16 config=1-4-4-4-1 expected=5000 emitted=5000 received=5000 wrong_checksum=0
+CHECK OK queue=rigtorp runtime=std size=16x16 config=1-16-16-16-1 expected=5000 emitted=5000 received=5000 wrong_checksum=0
+CHECK OK queue=rigtorp runtime=coop size=16x16 config=1-4-4-4-1 expected=5000 emitted=5000 received=5000 wrong_checksum=0
+CHECK OK queue=rigtorp runtime=coop size=16x16 config=1-16-16-16-1 expected=5000 emitted=5000 received=5000 wrong_checksum=0
+CHECK OK queue=rigtorp runtime=std size=512x512 config=1-4-4-4-1 expected=300 emitted=300 received=300 wrong_checksum=0
+CHECK OK queue=rigtorp runtime=std size=512x512 config=1-16-16-16-1 expected=300 emitted=300 received=300 wrong_checksum=0
+CHECK OK queue=rigtorp runtime=coop size=512x512 config=1-4-4-4-1 expected=300 emitted=300 received=300 wrong_checksum=0
+CHECK OK queue=rigtorp runtime=coop size=512x512 config=1-16-16-16-1 expected=300 emitted=300 received=300 wrong_checksum=0

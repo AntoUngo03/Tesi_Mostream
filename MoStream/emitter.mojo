@@ -19,8 +19,9 @@ from MoStream.communicator import MessageTrait, MessageWrapper, Communicator
 @fieldwise_init
 struct Emitter[Out: MessageTrait]:
     var outComm: Pointer[Communicator[Self.Out, True], MutUntrackedOrigin]
+    var replica: Int # replica index of the emitting node (producer identity on outComm)
 
     # produce a new output element for the current input element being processed
     #   by a TRANSFORM_MANY stage, by pushing it to the output communicator
     def emit(mut self, var output: Self.Out):
-        self.outComm[].push(MessageWrapper[Self.Out](data = output^, eos = False))
+        self.outComm[].push(MessageWrapper[Self.Out](data = output^, eos = False), self.replica)

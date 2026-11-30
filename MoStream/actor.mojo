@@ -35,28 +35,31 @@ struct Actor[StageT: StageTrait](Movable & Deinitable):
     var pending_input: Optional[MessageWrapper[Self.StageT.InType]]
     var pending_output: Optional[MessageWrapper[Self.StageT.OutType]]
     var done: Bool
+    var replica: Int # replica index: consumer identity on in_comm, producer identity on out_comm
 
     # constructor
     def __init__(out self,
                 stage: Self.StageT,
                 in_comm: Pointer[mut=True, Communicator[Self.StageT.InType], MutUntrackedOrigin],
-                out_comm: Pointer[mut=True, Communicator[Self.StageT.OutType], MutUntrackedOrigin]):
+                out_comm: Pointer[mut=True, Communicator[Self.StageT.OutType], MutUntrackedOrigin],
+                replica: Int):
         self.stage = stage.copy()
         self.in_comm = in_comm
         self.out_comm = out_comm
         self.pending_input = None
         self.pending_output = None
         self.done = False
+        self.replica = replica
 
     # get a new input (the pending one or try to pop from the input communicator)
     def take_or_try_pop_input(mut self) -> Optional[MessageWrapper[Self.StageT.InType]]:
         if self.pending_input:
             return Optional(self.pending_input.take())
-        return self.in_comm[].try_pop()
+        return self.in_comm[].try_pop(self.replica)
 
     # try to pop an input for parking, returns true if successful
     def try_pop_input_for_parking(mut self) -> Bool:
-        var maybe_msg = self.in_comm[].try_pop()
+        var maybe_msg = self.in_comm[].try_pop(self.replica)
         if maybe_msg:
             self.pending_input = maybe_msg^
             return True
@@ -65,7 +68,7 @@ struct Actor[StageT: StageTrait](Movable & Deinitable):
     # retry pushing the pending output
     def retry_push_pending_output(mut self) -> Bool:
         if self.pending_output:
-            var not_delivered = self.out_comm[].try_push(self.pending_output.take())
+            var not_delivered = self.out_comm[].try_push(self.pending_output.take(), self.replica)
             if not_delivered:
                 self.pending_output = not_delivered^
                 return False
@@ -80,11 +83,11 @@ struct Actor[StageT: StageTrait](Movable & Deinitable):
         var maybe_output = self.stage.next_element()
         if not maybe_output:
             self.done = True
-            self.out_comm[].producer_finished()
+            self.out_comm[].producer_finished(self.replica)
             self.stage.received_eos()
             return ActorStatus.DONE
         var msg = MessageWrapper[Self.StageT.OutType](data=rebind[Optional[Self.StageT.OutType]](maybe_output).take(), eos=False)
-        var not_delivered = self.out_comm[].try_push(msg^)
+        var not_delivered = self.out_comm[].try_push(msg^, self.replica)
         if not_delivered:
             self.pending_output = not_delivered^
             return ActorStatus.BLOCKED_OUTPUT
@@ -102,7 +105,7 @@ struct Actor[StageT: StageTrait](Movable & Deinitable):
         var input = maybe_input.take()
         if input.eos:
             self.done = True
-            self.out_comm[].producer_finished()
+            self.out_comm[].producer_finished(self.replica)
             self.stage.received_eos()
             # try to destroy the input communicator
             if (self.in_comm[].check_isDestroyable()):
@@ -112,7 +115,7 @@ struct Actor[StageT: StageTrait](Movable & Deinitable):
         var maybe_output = self.stage.compute(rebind[MessageWrapper[Self.StageT.InType]](input).data.take())
         if maybe_output:
             var output = MessageWrapper[Self.StageT.OutType](data=rebind[Optional[Self.StageT.OutType]](maybe_output).take(), eos=False)
-            var not_delivered = self.out_comm[].try_push(output^)
+            var not_delivered = self.out_comm[].try_push(output^, self.replica)
             if not_delivered:
                 self.pending_output = not_delivered^
                 return ActorStatus.BLOCKED_OUTPUT

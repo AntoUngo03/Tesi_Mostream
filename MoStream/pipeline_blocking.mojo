@@ -52,7 +52,7 @@ from std.os import getenv
 from std.python import Python
 from std.sys.terminate import exit
 from MoStream.communicator import MessageTrait, MessageWrapper
-from MoStream.communication_queue import COMMUNICATION_QUEUE_NAME, USE_RIGTORP
+from MoStream.communication_queue import COMMUNICATION_QUEUE_NAME, USE_RIGTORP, USE_TSIGAS, USE_WCQ
 from MoStream.MPMC_queue import MPMCQueue
 from MoStream.MPMC_queue_rigtorp import RigtorpMPMCQueue
 from MoStream.node import NodeTrait
@@ -66,6 +66,9 @@ struct BlockingQueue[T: Copyable & Deinitable](Movable):
     var vyukov: Pointer[MPMCQueue[Self.T], MutUntrackedOrigin]
 
     def __init__(out self, size: Int) raises:
+        # BlockingQueue conosce solo Vyukov e Rigtorp: con gli altri backend userebbe
+        # Vyukov stampando però il nome del backend scelto.
+        comptime assert not (USE_TSIGAS or USE_WCQ), "{MoStream} Assert: BlockingPipeline supports only the Vyukov and Rigtorp backends!"
         self.rigtorp = Pointer[RigtorpMPMCQueue[Self.T], MutUntrackedOrigin].unsafe_dangling()
         self.vyukov = Pointer[MPMCQueue[Self.T], MutUntrackedOrigin].unsafe_dangling()
         comptime if USE_RIGTORP:

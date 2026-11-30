@@ -1,0 +1,8 @@
+vyukov std 1+1: IDENTICAL reference=200774 mostream=200774 common=200774 missing=0 extra=0 jaccard=1.000000
+vyukov std 1+4: IDENTICAL reference=200774 mostream=200774 common=200774 missing=0 extra=0 jaccard=1.000000
+vyukov coop 1+1: IDENTICAL reference=200774 mostream=200774 common=200774 missing=0 extra=0 jaccard=1.000000
+vyukov coop 1+4: IDENTICAL reference=200774 mostream=200774 common=200774 missing=0 extra=0 jaccard=1.000000
+rigtorp std 1+1: IDENTICAL reference=200774 mostream=200774 common=200774 missing=0 extra=0 jaccard=1.000000
+rigtorp std 1+4: IDENTICAL reference=200774 mostream=200774 common=200774 missing=0 extra=0 jaccard=1.000000
+rigtorp coop 1+1: IDENTICAL reference=200774 mostream=200774 common=200774 missing=0 extra=0 jaccard=1.000000
+rigtorp coop 1+4: IDENTICAL reference=200774 mostream=200774 common=200774 missing=0 extra=0 jaccard=1.000000

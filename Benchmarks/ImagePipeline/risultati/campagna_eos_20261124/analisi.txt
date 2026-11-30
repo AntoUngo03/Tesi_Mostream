@@ -1,0 +1,29 @@
+
+== Parte A, 512x512, 60 s (img/s) ==
+std 1-2-4-2-1 w=10             n=5  V      10,532  R      10,530  R/V 1.000 [0.997,1.002]  vinte R 2/5  CV V 0.1% R 0.2%  | oggi/ottobre V 1.036 R 1.034
+std 1-8-16-8-1 w=34            n=5  V      18,653  R      19,800  R/V 1.062 [1.056,1.073]  vinte R 5/5  CV V 0.4% R 0.5%  | oggi/ottobre V 0.947 R 1.002
+coop 1-2-4-2-1 w=10            n=5  V      10,022  R       9,988  R/V 0.997 [0.992,1.009]  vinte R 2/5  CV V 0.3% R 0.6%  | oggi/ottobre V 1.015 R 1.009
+coop 1-8-16-8-1 w=34           n=5  V      18,416  R      18,409  R/V 1.000 [0.994,1.008]  vinte R 4/5  CV V 0.3% R 0.4%  | oggi/ottobre V 0.996 R 1.002
+coop 1-8-16-8-1 w=8            n=5  V      13,313  R      13,298  R/V 0.999 [0.996,1.004]  vinte R 3/5  CV V 0.2% R 0.1%  | oggi/ottobre V 1.049 R 1.048
+
+== Parte B, lato variabile, 20 s (img/s) ==
+std 1-4-4-4-1 16x16            n=5  V   1,489,071  R   1,429,934  R/V 0.960 [0.953,0.965]  vinte R 0/5  CV V 0.5% R 0.2%  | oggi/ottobre V 1.026 R 0.969
+std 1-4-4-4-1 32x32            n=5  V     746,502  R     734,419  R/V 0.984 [0.980,0.987]  vinte R 0/5  CV V 0.2% R 0.1%  | oggi/ottobre V 1.012 R 0.990
+std 1-4-4-4-1 64x64            n=5  V     334,040  R     331,010  R/V 0.991 [0.990,0.992]  vinte R 0/5  CV V 0.0% R 0.1%  | oggi/ottobre V 1.008 R 0.994
+std 1-4-4-4-1 128x128          n=5  V     128,132  R     127,737  R/V 0.997 [0.995,0.999]  vinte R 0/5  CV V 0.1% R 0.1%  | oggi/ottobre V 1.006 R 1.000
+std 1-4-4-4-1 512x512          n=5  V      12,034  R      11,857  R/V 0.985 [0.977,0.994]  vinte R 0/5  CV V 0.5% R 0.4%  | oggi/ottobre V 1.003 R 0.996
+std 1-16-16-16-1 16x16         n=5  V   1,915,919  R   2,344,558  R/V 1.224 [1.200,2.623]  vinte R 5/5  CV V 24.0% R 2.6%  | oggi/ottobre V 1.004 R 0.939
+std 1-16-16-16-1 32x32         n=5  V   1,468,611  R   1,785,125  R/V 1.216 [1.122,1.257]  vinte R 5/5  CV V 3.8% R 0.1%  | oggi/ottobre V 0.960 R 0.993
+std 1-16-16-16-1 64x64         n=5  V     749,096  R     783,528  R/V 1.046 [1.045,1.102]  vinte R 5/5  CV V 2.1% R 0.0%  | oggi/ottobre V 0.957 R 0.948
+std 1-16-16-16-1 128x128       n=5  V     267,216  R     296,458  R/V 1.109 [1.100,1.154]  vinte R 5/5  CV V 1.7% R 0.1%  | oggi/ottobre V 0.961 R 1.054
+std 1-16-16-16-1 512x512       n=5  V      19,273  R      20,002  R/V 1.038 [1.026,1.058]  vinte R 5/5  CV V 0.8% R 0.6%  | oggi/ottobre V 0.955 R 0.985
+coop 1-4-4-4-1 16x16           n=5  V     262,329  R     277,342  R/V 1.057 [0.934,1.090]  vinte R 3/5  CV V 4.9% R 3.4%  | oggi/ottobre V 1.000 R 1.023
+coop 1-4-4-4-1 32x32           n=5  V     286,931  R     274,803  R/V 0.958 [0.665,1.048]  vinte R 1/5  CV V 16.4% R 4.1%  | oggi/ottobre V 0.968 R 0.982
+coop 1-4-4-4-1 64x64           n=5  V     256,164  R     252,567  R/V 0.986 [0.979,1.013]  vinte R 1/5  CV V 0.9% R 0.7%  | oggi/ottobre V 1.007 R 0.992
+coop 1-4-4-4-1 128x128         n=5  V     114,741  R     114,443  R/V 0.997 [0.993,1.000]  vinte R 1/5  CV V 0.2% R 0.2%  | oggi/ottobre V 1.000 R 1.000
+coop 1-4-4-4-1 512x512         n=5  V      11,522  R      11,538  R/V 1.001 [0.995,1.009]  vinte R 3/5  CV V 0.3% R 0.4%  | oggi/ottobre V 1.000 R 1.000
+coop 1-16-16-16-1 16x16        n=5  V     152,326  R     151,649  R/V 0.996 [0.970,1.002]  vinte R 2/5  CV V 0.5% R 1.2%  | oggi/ottobre V 1.003 R 1.001
+coop 1-16-16-16-1 32x32        n=5  V     150,280  R     150,968  R/V 1.005 [0.986,1.019]  vinte R 3/5  CV V 1.0% R 0.6%  | oggi/ottobre V 0.986 R 0.987
+coop 1-16-16-16-1 64x64        n=5  V     151,305  R     153,042  R/V 1.011 [0.986,1.032]  vinte R 3/5  CV V 1.2% R 1.5%  | oggi/ottobre V 1.011 R 0.994
+coop 1-16-16-16-1 128x128      n=5  V     155,385  R     151,807  R/V 0.977 [0.953,1.024]  vinte R 2/5  CV V 1.9% R 1.9%  | oggi/ottobre V 1.032 R 0.979
+coop 1-16-16-16-1 512x512      n=5  V      15,834  R      15,830  R/V 1.000 [0.849,1.005]  vinte R 2/5  CV V 0.2% R 6.2%  | oggi/ottobre V 0.997 R 0.999

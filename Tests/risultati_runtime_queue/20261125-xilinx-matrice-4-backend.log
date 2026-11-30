@@ -1,0 +1,2673 @@
+Imported from /home/ungolo/mostream-tsigas-wcq/Tests/test_runtime_queue.mojo:8:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/__init__.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/pipeline.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/communication_queue.mojo:20:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq_indexed.mojo:29:
+/home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq.mojo:47:60: warning: 'UnsafePointer' is deprecated, use 'Pointer' instead
+    external_call["mostream_wcq_load2", NoneType](address, UnsafePointer(to=entry), UnsafePointer(to=note))
+                                                           ^~~~~~~~~~~~~
+                                                           Pointer
+<unknown>:0: note: 'UnsafePointer' declared here
+Imported from /home/ungolo/mostream-tsigas-wcq/Tests/test_runtime_queue.mojo:8:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/__init__.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/pipeline.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/communication_queue.mojo:20:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq_indexed.mojo:29:
+/home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq.mojo:47:85: warning: 'UnsafePointer' is deprecated, use 'Pointer' instead
+    external_call["mostream_wcq_load2", NoneType](address, UnsafePointer(to=entry), UnsafePointer(to=note))
+                                                                                    ^~~~~~~~~~~~~
+                                                                                    Pointer
+<unknown>:0: note: 'UnsafePointer' declared here
+vyukov farm standard 1 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 standard farm
+vyukov farm standard 1 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 standard farm
+vyukov farm standard 1 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 standard farm
+vyukov farm standard 1 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 standard farm
+vyukov farm standard 1 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 standard farm
+vyukov farm standard 1 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 standard farm
+vyukov farm standard 2 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 standard farm
+vyukov farm standard 2 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 standard farm
+vyukov farm standard 2 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 standard farm
+vyukov farm standard 2 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 standard farm
+vyukov farm standard 2 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 standard farm
+vyukov farm standard 2 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 standard farm
+vyukov farm standard 4 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 standard farm
+vyukov farm standard 4 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 standard farm
+vyukov farm standard 4 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 standard farm
+vyukov farm standard 4 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 standard farm
+vyukov farm standard 4 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 standard farm
+vyukov farm standard 4 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 standard farm
+vyukov farm cooperative 1 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 cooperative farm
+vyukov farm cooperative 1 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 cooperative farm
+vyukov farm cooperative 1 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 cooperative farm
+vyukov farm cooperative 1 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 cooperative farm
+vyukov farm cooperative 1 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 cooperative farm
+vyukov farm cooperative 1 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 cooperative farm
+vyukov farm cooperative 2 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 cooperative farm
+vyukov farm cooperative 2 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 cooperative farm
+vyukov farm cooperative 2 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 cooperative farm
+vyukov farm cooperative 2 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 cooperative farm
+vyukov farm cooperative 2 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 cooperative farm
+vyukov farm cooperative 2 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 cooperative farm
+vyukov farm cooperative 4 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 cooperative farm
+vyukov farm cooperative 4 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 cooperative farm
+vyukov farm cooperative 4 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 cooperative farm
+vyukov farm cooperative 4 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 cooperative farm
+vyukov farm cooperative 4 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 cooperative farm
+vyukov farm cooperative 4 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 cooperative farm
+vyukov mpmc standard 1 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 standard mpmc
+vyukov mpmc standard 1 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 standard mpmc
+vyukov mpmc standard 1 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 standard mpmc
+vyukov mpmc standard 1 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 standard mpmc
+vyukov mpmc standard 1 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 standard mpmc
+vyukov mpmc standard 1 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 standard mpmc
+vyukov mpmc standard 2 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 standard mpmc
+vyukov mpmc standard 2 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 standard mpmc
+vyukov mpmc standard 2 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 standard mpmc
+vyukov mpmc standard 2 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 standard mpmc
+vyukov mpmc standard 2 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 standard mpmc
+vyukov mpmc standard 2 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 standard mpmc
+vyukov mpmc standard 4 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 standard mpmc
+vyukov mpmc standard 4 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 standard mpmc
+vyukov mpmc standard 4 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 standard mpmc
+vyukov mpmc standard 4 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 standard mpmc
+vyukov mpmc standard 4 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 standard mpmc
+vyukov mpmc standard 4 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 standard mpmc
+vyukov mpmc cooperative 1 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 cooperative mpmc
+vyukov mpmc cooperative 1 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 cooperative mpmc
+vyukov mpmc cooperative 1 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 cooperative mpmc
+vyukov mpmc cooperative 1 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 cooperative mpmc
+vyukov mpmc cooperative 1 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 cooperative mpmc
+vyukov mpmc cooperative 1 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 cooperative mpmc
+vyukov mpmc cooperative 2 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 cooperative mpmc
+vyukov mpmc cooperative 2 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 cooperative mpmc
+vyukov mpmc cooperative 2 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 cooperative mpmc
+vyukov mpmc cooperative 2 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 cooperative mpmc
+vyukov mpmc cooperative 2 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 cooperative mpmc
+vyukov mpmc cooperative 2 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 cooperative mpmc
+vyukov mpmc cooperative 4 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 cooperative mpmc
+vyukov mpmc cooperative 4 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 cooperative mpmc
+vyukov mpmc cooperative 4 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 cooperative mpmc
+vyukov mpmc cooperative 4 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 cooperative mpmc
+vyukov mpmc cooperative 4 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 cooperative mpmc
+vyukov mpmc cooperative 4 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: vyukov[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 cooperative mpmc
+Imported from /home/ungolo/mostream-tsigas-wcq/Tests/test_runtime_queue.mojo:8:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/__init__.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/pipeline.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/communication_queue.mojo:20:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq_indexed.mojo:29:
+/home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq.mojo:47:60: warning: 'UnsafePointer' is deprecated, use 'Pointer' instead
+    external_call["mostream_wcq_load2", NoneType](address, UnsafePointer(to=entry), UnsafePointer(to=note))
+                                                           ^~~~~~~~~~~~~
+                                                           Pointer
+<unknown>:0: note: 'UnsafePointer' declared here
+Imported from /home/ungolo/mostream-tsigas-wcq/Tests/test_runtime_queue.mojo:8:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/__init__.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/pipeline.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/communication_queue.mojo:20:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq_indexed.mojo:29:
+/home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq.mojo:47:85: warning: 'UnsafePointer' is deprecated, use 'Pointer' instead
+    external_call["mostream_wcq_load2", NoneType](address, UnsafePointer(to=entry), UnsafePointer(to=note))
+                                                                                    ^~~~~~~~~~~~~
+                                                                                    Pointer
+<unknown>:0: note: 'UnsafePointer' declared here
+rigtorp farm standard 1 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 standard farm
+rigtorp farm standard 1 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 standard farm
+rigtorp farm standard 1 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 standard farm
+rigtorp farm standard 1 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 standard farm
+rigtorp farm standard 1 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 standard farm
+rigtorp farm standard 1 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 standard farm
+rigtorp farm standard 2 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 standard farm
+rigtorp farm standard 2 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 standard farm
+rigtorp farm standard 2 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 standard farm
+rigtorp farm standard 2 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 standard farm
+rigtorp farm standard 2 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 standard farm
+rigtorp farm standard 2 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 standard farm
+rigtorp farm standard 4 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 standard farm
+rigtorp farm standard 4 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 standard farm
+rigtorp farm standard 4 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 standard farm
+rigtorp farm standard 4 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 standard farm
+rigtorp farm standard 4 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 standard farm
+rigtorp farm standard 4 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 standard farm
+rigtorp farm cooperative 1 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 cooperative farm
+rigtorp farm cooperative 1 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 cooperative farm
+rigtorp farm cooperative 1 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 cooperative farm
+rigtorp farm cooperative 1 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 cooperative farm
+rigtorp farm cooperative 1 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 cooperative farm
+rigtorp farm cooperative 1 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 cooperative farm
+rigtorp farm cooperative 2 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 cooperative farm
+rigtorp farm cooperative 2 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 cooperative farm
+rigtorp farm cooperative 2 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 cooperative farm
+rigtorp farm cooperative 2 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 cooperative farm
+rigtorp farm cooperative 2 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 cooperative farm
+rigtorp farm cooperative 2 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 cooperative farm
+rigtorp farm cooperative 4 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 cooperative farm
+rigtorp farm cooperative 4 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 cooperative farm
+rigtorp farm cooperative 4 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 cooperative farm
+rigtorp farm cooperative 4 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 cooperative farm
+rigtorp farm cooperative 4 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 cooperative farm
+rigtorp farm cooperative 4 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 cooperative farm
+rigtorp mpmc standard 1 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 standard mpmc
+rigtorp mpmc standard 1 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 standard mpmc
+rigtorp mpmc standard 1 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 standard mpmc
+rigtorp mpmc standard 1 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 standard mpmc
+rigtorp mpmc standard 1 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 standard mpmc
+rigtorp mpmc standard 1 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 standard mpmc
+rigtorp mpmc standard 2 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 standard mpmc
+rigtorp mpmc standard 2 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 standard mpmc
+rigtorp mpmc standard 2 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 standard mpmc
+rigtorp mpmc standard 2 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 standard mpmc
+rigtorp mpmc standard 2 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 standard mpmc
+rigtorp mpmc standard 2 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 standard mpmc
+rigtorp mpmc standard 4 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 standard mpmc
+rigtorp mpmc standard 4 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 standard mpmc
+rigtorp mpmc standard 4 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 standard mpmc
+rigtorp mpmc standard 4 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 standard mpmc
+rigtorp mpmc standard 4 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 standard mpmc
+rigtorp mpmc standard 4 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 standard mpmc
+rigtorp mpmc cooperative 1 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 cooperative mpmc
+rigtorp mpmc cooperative 1 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 cooperative mpmc
+rigtorp mpmc cooperative 1 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 cooperative mpmc
+rigtorp mpmc cooperative 1 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 cooperative mpmc
+rigtorp mpmc cooperative 1 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 cooperative mpmc
+rigtorp mpmc cooperative 1 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 cooperative mpmc
+rigtorp mpmc cooperative 2 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 cooperative mpmc
+rigtorp mpmc cooperative 2 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 cooperative mpmc
+rigtorp mpmc cooperative 2 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 cooperative mpmc
+rigtorp mpmc cooperative 2 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 cooperative mpmc
+rigtorp mpmc cooperative 2 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 cooperative mpmc
+rigtorp mpmc cooperative 2 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 cooperative mpmc
+rigtorp mpmc cooperative 4 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 cooperative mpmc
+rigtorp mpmc cooperative 4 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 cooperative mpmc
+rigtorp mpmc cooperative 4 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 cooperative mpmc
+rigtorp mpmc cooperative 4 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 cooperative mpmc
+rigtorp mpmc cooperative 4 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 cooperative mpmc
+rigtorp mpmc cooperative 4 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: rigtorp[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 cooperative mpmc
+Imported from /home/ungolo/mostream-tsigas-wcq/Tests/test_runtime_queue.mojo:8:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/__init__.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/pipeline.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/communication_queue.mojo:20:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq_indexed.mojo:29:
+/home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq.mojo:47:60: warning: 'UnsafePointer' is deprecated, use 'Pointer' instead
+    external_call["mostream_wcq_load2", NoneType](address, UnsafePointer(to=entry), UnsafePointer(to=note))
+                                                           ^~~~~~~~~~~~~
+                                                           Pointer
+<unknown>:0: note: 'UnsafePointer' declared here
+Imported from /home/ungolo/mostream-tsigas-wcq/Tests/test_runtime_queue.mojo:8:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/__init__.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/pipeline.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/communication_queue.mojo:20:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq_indexed.mojo:29:
+/home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq.mojo:47:85: warning: 'UnsafePointer' is deprecated, use 'Pointer' instead
+    external_call["mostream_wcq_load2", NoneType](address, UnsafePointer(to=entry), UnsafePointer(to=note))
+                                                                                    ^~~~~~~~~~~~~
+                                                                                    Pointer
+<unknown>:0: note: 'UnsafePointer' declared here
+tsigas farm standard 1 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 standard farm
+tsigas farm standard 1 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 standard farm
+tsigas farm standard 1 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 standard farm
+tsigas farm standard 1 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 standard farm
+tsigas farm standard 1 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 standard farm
+tsigas farm standard 1 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 standard farm
+tsigas farm standard 2 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 standard farm
+tsigas farm standard 2 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 standard farm
+tsigas farm standard 2 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 standard farm
+tsigas farm standard 2 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 standard farm
+tsigas farm standard 2 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 standard farm
+tsigas farm standard 2 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 standard farm
+tsigas farm standard 4 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 standard farm
+tsigas farm standard 4 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 standard farm
+tsigas farm standard 4 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 standard farm
+tsigas farm standard 4 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 standard farm
+tsigas farm standard 4 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 standard farm
+tsigas farm standard 4 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 standard farm
+tsigas farm cooperative 1 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 cooperative farm
+tsigas farm cooperative 1 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 cooperative farm
+tsigas farm cooperative 1 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 cooperative farm
+tsigas farm cooperative 1 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 cooperative farm
+tsigas farm cooperative 1 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 cooperative farm
+tsigas farm cooperative 1 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 cooperative farm
+tsigas farm cooperative 2 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 cooperative farm
+tsigas farm cooperative 2 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 cooperative farm
+tsigas farm cooperative 2 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 cooperative farm
+tsigas farm cooperative 2 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 cooperative farm
+tsigas farm cooperative 2 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 cooperative farm
+tsigas farm cooperative 2 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 cooperative farm
+tsigas farm cooperative 4 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 cooperative farm
+tsigas farm cooperative 4 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 cooperative farm
+tsigas farm cooperative 4 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 cooperative farm
+tsigas farm cooperative 4 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 cooperative farm
+tsigas farm cooperative 4 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 cooperative farm
+tsigas farm cooperative 4 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 cooperative farm
+tsigas mpmc standard 1 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 standard mpmc
+tsigas mpmc standard 1 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 standard mpmc
+tsigas mpmc standard 1 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 standard mpmc
+tsigas mpmc standard 1 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 standard mpmc
+tsigas mpmc standard 1 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 standard mpmc
+tsigas mpmc standard 1 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 standard mpmc
+tsigas mpmc standard 2 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 standard mpmc
+tsigas mpmc standard 2 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 standard mpmc
+tsigas mpmc standard 2 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 standard mpmc
+tsigas mpmc standard 2 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 standard mpmc
+tsigas mpmc standard 2 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 standard mpmc
+tsigas mpmc standard 2 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 standard mpmc
+tsigas mpmc standard 4 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 standard mpmc
+tsigas mpmc standard 4 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 standard mpmc
+tsigas mpmc standard 4 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 standard mpmc
+tsigas mpmc standard 4 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 standard mpmc
+tsigas mpmc standard 4 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 standard mpmc
+tsigas mpmc standard 4 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 standard mpmc
+tsigas mpmc cooperative 1 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 cooperative mpmc
+tsigas mpmc cooperative 1 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 cooperative mpmc
+tsigas mpmc cooperative 1 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 cooperative mpmc
+tsigas mpmc cooperative 1 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 cooperative mpmc
+tsigas mpmc cooperative 1 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 cooperative mpmc
+tsigas mpmc cooperative 1 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 cooperative mpmc
+tsigas mpmc cooperative 2 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 cooperative mpmc
+tsigas mpmc cooperative 2 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 cooperative mpmc
+tsigas mpmc cooperative 2 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 cooperative mpmc
+tsigas mpmc cooperative 2 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 cooperative mpmc
+tsigas mpmc cooperative 2 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 cooperative mpmc
+tsigas mpmc cooperative 2 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 cooperative mpmc
+tsigas mpmc cooperative 4 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 cooperative mpmc
+tsigas mpmc cooperative 4 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 cooperative mpmc
+tsigas mpmc cooperative 4 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 cooperative mpmc
+tsigas mpmc cooperative 4 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 cooperative mpmc
+tsigas mpmc cooperative 4 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 cooperative mpmc
+tsigas mpmc cooperative 4 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: tsigas[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 cooperative mpmc
+Imported from /home/ungolo/mostream-tsigas-wcq/Tests/test_runtime_queue.mojo:8:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/__init__.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/pipeline.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/communication_queue.mojo:20:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq_indexed.mojo:29:
+/home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq.mojo:47:60: warning: 'UnsafePointer' is deprecated, use 'Pointer' instead
+    external_call["mostream_wcq_load2", NoneType](address, UnsafePointer(to=entry), UnsafePointer(to=note))
+                                                           ^~~~~~~~~~~~~
+                                                           Pointer
+<unknown>:0: note: 'UnsafePointer' declared here
+Imported from /home/ungolo/mostream-tsigas-wcq/Tests/test_runtime_queue.mojo:8:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/__init__.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/pipeline.mojo:19:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/communication_queue.mojo:20:
+Imported from /home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq_indexed.mojo:29:
+/home/ungolo/mostream-tsigas-wcq/MoStream/MPMC_queue_wcq.mojo:47:85: warning: 'UnsafePointer' is deprecated, use 'Pointer' instead
+    external_call["mostream_wcq_load2", NoneType](address, UnsafePointer(to=entry), UnsafePointer(to=note))
+                                                                                    ^~~~~~~~~~~~~
+                                                                                    Pointer
+<unknown>:0: note: 'UnsafePointer' declared here
+wcq farm standard 1 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 standard farm
+wcq farm standard 1 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 standard farm
+wcq farm standard 1 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 standard farm
+wcq farm standard 1 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 standard farm
+wcq farm standard 1 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 standard farm
+wcq farm standard 1 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 3 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 standard farm
+wcq farm standard 2 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 standard farm
+wcq farm standard 2 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 standard farm
+wcq farm standard 2 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 standard farm
+wcq farm standard 2 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 standard farm
+wcq farm standard 2 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 standard farm
+wcq farm standard 2 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 standard farm
+wcq farm standard 4 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 standard farm
+wcq farm standard 4 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 standard farm
+wcq farm standard 4 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 standard farm
+wcq farm standard 4 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 standard farm
+wcq farm standard 4 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 standard farm
+wcq farm standard 4 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 standard farm
+wcq farm cooperative 1 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 cooperative farm
+wcq farm cooperative 1 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 cooperative farm
+wcq farm cooperative 1 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 cooperative farm
+wcq farm cooperative 1 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 cooperative farm
+wcq farm cooperative 1 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 cooperative farm
+wcq farm cooperative 1 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 3 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 cooperative farm
+wcq farm cooperative 2 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 cooperative farm
+wcq farm cooperative 2 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 cooperative farm
+wcq farm cooperative 2 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 cooperative farm
+wcq farm cooperative 2 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 cooperative farm
+wcq farm cooperative 2 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 cooperative farm
+wcq farm cooperative 2 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 cooperative farm
+wcq farm cooperative 4 0 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 cooperative farm
+wcq farm cooperative 4 0 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 cooperative farm
+wcq farm cooperative 4 1 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 cooperative farm
+wcq farm cooperative 4 1 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 cooperative farm
+wcq farm cooperative 4 2003 2
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 cooperative farm
+wcq farm cooperative 4 2003 16
+[36m{MoStream} Starting pipeline execution with 3 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 cooperative farm
+wcq mpmc standard 1 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 standard mpmc
+wcq mpmc standard 1 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 standard mpmc
+wcq mpmc standard 1 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 standard mpmc
+wcq mpmc standard 1 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 standard mpmc
+wcq mpmc standard 1 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 standard mpmc
+wcq mpmc standard 1 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 4 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 standard mpmc
+wcq mpmc standard 2 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 standard mpmc
+wcq mpmc standard 2 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 standard mpmc
+wcq mpmc standard 2 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 standard mpmc
+wcq mpmc standard 2 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 standard mpmc
+wcq mpmc standard 2 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 standard mpmc
+wcq mpmc standard 2 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 6 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 standard mpmc
+wcq mpmc standard 4 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 standard mpmc
+wcq mpmc standard 4 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 standard mpmc
+wcq mpmc standard 4 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 standard mpmc
+wcq mpmc standard 4 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 standard mpmc
+wcq mpmc standard 4 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 standard mpmc
+wcq mpmc standard 4 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Standard MoStream runtime is used with 10 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 standard mpmc
+wcq mpmc cooperative 1 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 2 cooperative mpmc
+wcq mpmc cooperative 1 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 1 16 cooperative mpmc
+wcq mpmc cooperative 1 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 2 cooperative mpmc
+wcq mpmc cooperative 1 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 1 16 cooperative mpmc
+wcq mpmc cooperative 1 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 2 cooperative mpmc
+wcq mpmc cooperative 1 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 4 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 1 16 cooperative mpmc
+wcq mpmc cooperative 2 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 2 cooperative mpmc
+wcq mpmc cooperative 2 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 2 16 cooperative mpmc
+wcq mpmc cooperative 2 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 2 cooperative mpmc
+wcq mpmc cooperative 2 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 2 16 cooperative mpmc
+wcq mpmc cooperative 2 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 2 cooperative mpmc
+wcq mpmc cooperative 2 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 6 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 2 16 cooperative mpmc
+wcq mpmc cooperative 4 0 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 2 cooperative mpmc
+wcq mpmc cooperative 4 0 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 0 4 16 cooperative mpmc
+wcq mpmc cooperative 4 1 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 2 cooperative mpmc
+wcq mpmc cooperative 4 1 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 1 4 16 cooperative mpmc
+wcq mpmc cooperative 4 2003 2
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 2 cooperative mpmc
+wcq mpmc cooperative 4 2003 16
+[36m{MoStream} Starting pipeline execution with 4 stages and total parallelism of 10 nodes[0m
+[36m{MoStream} Cooperative MoStream runtime is used with 2 threads[0m
+[36m{MoStream} CPU pinning is disabled[0m
+[36m{MoStream} Inter-stage queue: wcq[0m
+[36m{MoStream} End-of-stream protocol: closed flag, try_pop[0m
+[36m{MoStream} Pipeline starts...[0m
+[36m{MoStream} ...terminated successfully![0m
+PASS runtime queue 2003 4 16 cooperative mpmc
+PASS: 288 integration configurations across 4 backends (vyukov, rigtorp, tsigas, wcq)
