@@ -13,12 +13,12 @@
 #  Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA.
 # ===------------------------------------------------------------------------=== #
 
-from MoStream.communicator import MessageTrait, MessageWrapper, Communicator
+from MoStream.communicator import MessageTrait, MessageWrapper, Communicator, STD_EXPLICIT_EOS
 
 # Emitter, used by TRANSFORM_MANY stages to emit output elements for the current input element being processed
 @fieldwise_init
 struct Emitter[Out: MessageTrait]:
-    var outComm: Pointer[Communicator[Self.Out, True], MutUntrackedOrigin]
+    var outComm: Pointer[Communicator[Self.Out, STD_EXPLICIT_EOS], MutUntrackedOrigin]
     var replica: Int # replica index of the emitting node (producer identity on outComm)
 
     # produce a new output element for the current input element being processed

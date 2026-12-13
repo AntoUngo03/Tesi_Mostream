@@ -15,7 +15,7 @@
 
 from std.runtime._asyncrt import TaskGroup
 from std.runtime import parallelism_level
-from MoStream.communicator import MessageTrait, Communicator
+from MoStream.communicator import MessageTrait, Communicator, STD_EXPLICIT_EOS
 from MoStream.communication_queue import COMMUNICATION_QUEUE_NAME, USE_SPSC
 from MoStream.node import NodeTrait, seq, parallel
 from MoStream.emitter import Emitter
@@ -114,13 +114,13 @@ struct Pipeline[*Ts: NodeTrait]:
                  M: MessageTrait]
                  (mut self,
                  mut tg: TaskGroup,
-                 in_comm: Pointer[mut=True, Communicator[M, True], MutUntrackedOrigin]) raises:
+                 in_comm: Pointer[mut=True, Communicator[M, STD_EXPLICIT_EOS], MutUntrackedOrigin]) raises:
         var np = self.nodes[idx].parallelism() # parallelism of node idx
-        var out_comm = Pointer[Communicator[Self.Ts[idx].StageT.OutType, True], MutUntrackedOrigin].unsafe_dangling()
+        var out_comm = Pointer[Communicator[Self.Ts[idx].StageT.OutType, STD_EXPLICIT_EOS], MutUntrackedOrigin].unsafe_dangling()
         comptime if idx < Self.N-1:
             var nc = self.nodes[idx+1].parallelism()
-            out_comm = unsafe_alloc[Communicator[Self.Ts[idx].StageT.OutType, True]](1)
-            out_comm.unsafe_write(Communicator[Self.Ts[idx].StageT.OutType, True](pN=np, cN=nc, queue_size=self.queue_size))
+            out_comm = unsafe_alloc[Communicator[Self.Ts[idx].StageT.OutType, STD_EXPLICIT_EOS]](1)
+            out_comm.unsafe_write(Communicator[Self.Ts[idx].StageT.OutType, STD_EXPLICIT_EOS](pN=np, cN=nc, queue_size=self.queue_size))
         for replica in range(0, np):
             var core_id = self.coreslist.get_next_core_id()
             var task = executor_task[idx, length](self.nodes[idx],
@@ -149,10 +149,13 @@ struct Pipeline[*Ts: NodeTrait]:
         print_cyan_color("{MoStream} Standard MoStream runtime is used with " + String(self.getNumNodes()) + " threads")
         print_cyan_color("{MoStream} CPU pinning is " + pinning)
         print_cyan_color("{MoStream} Inter-stage queue: " + String(COMMUNICATION_QUEUE_NAME))
-        print_cyan_color("{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop")
+        comptime if STD_EXPLICIT_EOS:
+            print_cyan_color("{MoStream} End-of-stream protocol: explicit EOS messages, blocking pop")
+        else:
+            print_cyan_color("{MoStream} End-of-stream protocol: closed flag, try_pop (MOSTREAM_IMPLICIT_EOS)")
         print_cyan_color("{MoStream} Pipeline starts...")
         var tg = TaskGroup()
-        var first_comm = Pointer[Communicator[Self.Ts[0].StageT.InType, True], MutUntrackedOrigin].unsafe_dangling()
+        var first_comm = Pointer[Communicator[Self.Ts[0].StageT.InType, STD_EXPLICIT_EOS], MutUntrackedOrigin].unsafe_dangling()
         self._run_from[0, Self.N](tg, first_comm)
         tg.wait()
         print_cyan_color("{MoStream} ...terminated successfully!")

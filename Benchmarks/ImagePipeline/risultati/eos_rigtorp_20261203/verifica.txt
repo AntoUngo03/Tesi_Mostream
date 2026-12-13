@@ -1,0 +1,10 @@
+esplicito CHECK OK queue=rigtorp runtime=std size=16x16 config=1-4-4-4-1 expected=5000 emitted=5000 received=5000 wrong_checksum=0
+esplicito CHECK OK queue=rigtorp runtime=std size=16x16 config=1-18-18-18-1 expected=5000 emitted=5000 received=5000 wrong_checksum=0
+esplicito CHECK OK queue=rigtorp runtime=std size=16x16 config=8-8-8-8-1 expected=40000 emitted=40000 received=40000 wrong_checksum=0
+esplicito CHECK OK queue=rigtorp runtime=std size=512x512 config=1-4-4-4-1 expected=300 emitted=300 received=300 wrong_checksum=0
+esplicito CHECK OK queue=rigtorp runtime=std size=512x512 config=1-18-18-18-1 expected=300 emitted=300 received=300 wrong_checksum=0
+implicito CHECK OK queue=rigtorp runtime=std size=16x16 config=1-4-4-4-1 expected=5000 emitted=5000 received=5000 wrong_checksum=0
+implicito CHECK OK queue=rigtorp runtime=std size=16x16 config=1-18-18-18-1 expected=5000 emitted=5000 received=5000 wrong_checksum=0
+implicito CHECK OK queue=rigtorp runtime=std size=16x16 config=8-8-8-8-1 expected=40000 emitted=40000 received=40000 wrong_checksum=0
+implicito CHECK OK queue=rigtorp runtime=std size=512x512 config=1-4-4-4-1 expected=300 emitted=300 received=300 wrong_checksum=0
+implicito CHECK OK queue=rigtorp runtime=std size=512x512 config=1-18-18-18-1 expected=300 emitted=300 received=300 wrong_checksum=0

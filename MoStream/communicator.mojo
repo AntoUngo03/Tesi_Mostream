@@ -32,6 +32,16 @@ from std.memory import Pointer
 # Stampa un messaggio di errore in rosso.
 from MoStream.utils import print_red_color
 
+# is_defined legge le definizioni passate in compilazione con -D.
+from std.sys import is_defined
+
+# Protocollo di fine stream del runtime standard. Di default EOS espliciti e pop
+# bloccante (explicit_eos = True). Con -D MOSTREAM_IMPLICIT_EOS=1 il runtime standard
+# usa invece il protocollo del runtime cooperativo (flag `closed`, explicit_eos = False)
+# e i consumatori ripetono try_pop finché arriva un messaggio: serve solo per
+# confrontare i due protocolli, il runtime cooperativo non cambia.
+comptime STD_EXPLICIT_EOS = not is_defined["MOSTREAM_IMPLICIT_EOS"]()
+
 # Requisiti di un messaggio trasportabile: deve poter essere copiato e distrutto.
 comptime MessageTrait = Copyable & Deinitable
 

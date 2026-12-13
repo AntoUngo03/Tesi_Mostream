@@ -1,0 +1,16 @@
+date=2026-12-09T11:13:32+00:00
+host=xilinx
+mojo=Mojo 1.1.0 (8189361e)
+cpu=INTEL(R) XEON(R) GOLD 5512U
+nproc=56
+repeats=5 total_messages=16000000 capacity=1024 works=0 100 places=libero fisso
+cpu_order=0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55
+7b58ca2ea23b64b960fc4cb699cd635d7db7e5539b9b10752a1911abffad6892  PWC_esterno/SPSC_matrix.mojo
+70bd0e7b73febee4f9b2384f1e126b006490e7df258322f478f3a1b91ff31a95  PWC_esterno/bench_pwc.mojo
+33a011c8c71bcf312659d84ddf389e36a2c8461c7870e2d483defa6f29499429  PWC_esterno/bench_spsc_1x1.mojo
+b17ee9d5fe0f180fb826dca660a47fcfb6d08bf39aad998ad824a507805bd986  PWC_esterno/pwc_channel.mojo
+cdb881027bd6b04ee13b5ce4c7d5d1f9595778039fec7c10d85d1f498988e7d5  PWC_esterno/spsc_queue_raw.mojo
+2d847b026bfb2bea8404c4d25ebc2b7bc2dbc04b35bae072efcde6b824f47ed5  PWC_esterno/test_pwc_push.mojo
+a79a5a391df1b3f15f682660f5130f6f46ac6a853cf226a187ada3dc4cf65d57  MoStream/MPMC_queue.mojo
+875a17a0416801271c4d1801fb3cb2487bf9605c6e75151948b1d26605770e7c  MoStream/MPMC_queue_rigtorp.mojo
+0ede48e8fc01a7e6af8d456848a0abd6d49e7bf856f230b9c776e3ad05c67ba0  MoStream/SPSC_queue_fastflow.mojo

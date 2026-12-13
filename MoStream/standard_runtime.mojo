@@ -14,7 +14,7 @@
 # ===------------------------------------------------------------------------=== #
 
 from std.collections import Optional
-from MoStream.communicator import MessageTrait, MessageWrapper, Communicator
+from MoStream.communicator import MessageTrait, MessageWrapper, Communicator, STD_EXPLICIT_EOS
 from MoStream.stage import StageKind, StageTrait
 from MoStream.node import NodeTrait
 from MoStream.emitter import Emitter
@@ -22,6 +22,20 @@ from MoStream.pipeline import CoresList, pin_thread_to_cpu
 from MoStream.utils import print_red_color
 from std.sys.terminate import exit
 from std.ffi import OwnedDLHandle, c_int
+
+# receive: next message for this replica. With explicit EOS (default) it is the
+#   blocking pop of the queue; with -D MOSTREAM_IMPLICIT_EOS=1 it repeats try_pop,
+#   which returns the EOS built by the consumer once the channel is closed and empty.
+@always_inline
+def receive[T: MessageTrait](comm: Pointer[mut=True, Communicator[T, STD_EXPLICIT_EOS], MutUntrackedOrigin],
+                            replica: Int) -> MessageWrapper[T]:
+    comptime if STD_EXPLICIT_EOS:
+        return comm[].pop(replica)
+    else:
+        var maybe_msg = comm[].try_pop(replica)
+        while not maybe_msg:
+            maybe_msg = comm[].try_pop(replica)
+        return maybe_msg.take()
 
 # Executor_task: the function that will be run by each task of the pipeline,
 #   executing the logic of a stage and communicates with the other stages through the Communicators.
@@ -33,8 +47,8 @@ async def executor_task[NodeT: NodeTrait,
                  idx: Int,
                  len: Int]
                  (mut node: NodeT,
-                 inComm: Pointer[mut=True, Communicator[In, True], MutUntrackedOrigin],
-                 outComm: Pointer[mut=True, Communicator[Out, True], MutUntrackedOrigin],
+                 inComm: Pointer[mut=True, Communicator[In, STD_EXPLICIT_EOS], MutUntrackedOrigin],
+                 outComm: Pointer[mut=True, Communicator[Out, STD_EXPLICIT_EOS], MutUntrackedOrigin],
                  core_id: Int,
                  replica: Int):
     try:
@@ -61,8 +75,8 @@ def execute_source[Stage: StageTrait,
                   In: MessageTrait,
                   Out: MessageTrait]
                   (mut s: Stage,
-                  inComm: Pointer[mut=True, Communicator[In, True], MutUntrackedOrigin],
-                  outComm: Pointer[mut=True, Communicator[Out, True], MutUntrackedOrigin],
+                  inComm: Pointer[mut=True, Communicator[In, STD_EXPLICIT_EOS], MutUntrackedOrigin],
+                  outComm: Pointer[mut=True, Communicator[Out, STD_EXPLICIT_EOS], MutUntrackedOrigin],
                   replica: Int) raises:
     var end_of_stream = False
     while (not end_of_stream):
@@ -79,12 +93,12 @@ def execute_sink[Stage: StageTrait,
                 In: MessageTrait,
                 Out: MessageTrait]
                 (mut s: Stage,
-                inComm: Pointer[mut=True, Communicator[In, True], MutUntrackedOrigin],
-                outComm: Pointer[mut=True, Communicator[Out, True], MutUntrackedOrigin],
+                inComm: Pointer[mut=True, Communicator[In, STD_EXPLICIT_EOS], MutUntrackedOrigin],
+                outComm: Pointer[mut=True, Communicator[Out, STD_EXPLICIT_EOS], MutUntrackedOrigin],
                 replica: Int) raises:
     var end_of_stream = False
     while (not end_of_stream):
-        var input = inComm[].pop(replica)
+        var input = receive(inComm, replica)
         if input.eos:
             end_of_stream = True
             s.received_eos()
@@ -100,12 +114,12 @@ def execute_transform[Stage: StageTrait,
                      In: MessageTrait,
                      Out: MessageTrait]
                      (mut s: Stage,
-                     inComm: Pointer[mut=True, Communicator[In, True], MutUntrackedOrigin],
-                     outComm: Pointer[mut=True, Communicator[Out, True], MutUntrackedOrigin],
+                     inComm: Pointer[mut=True, Communicator[In, STD_EXPLICIT_EOS], MutUntrackedOrigin],
+                     outComm: Pointer[mut=True, Communicator[Out, STD_EXPLICIT_EOS], MutUntrackedOrigin],
                      replica: Int) raises:
     var end_of_stream = False
     while (not end_of_stream):
-        var input = inComm[].pop(replica)
+        var input = receive(inComm, replica)
         if input.eos:
             end_of_stream = True
             outComm[].producer_finished(replica)
@@ -124,13 +138,13 @@ def execute_transform_many[Stage: StageTrait,
                           In: MessageTrait,
                           Out: MessageTrait]
                           (mut s: Stage,
-                          inComm: Pointer[mut=True, Communicator[In, True], MutUntrackedOrigin],
-                          outComm: Pointer[mut=True, Communicator[Out, True], MutUntrackedOrigin],
+                          inComm: Pointer[mut=True, Communicator[In, STD_EXPLICIT_EOS], MutUntrackedOrigin],
+                          outComm: Pointer[mut=True, Communicator[Out, STD_EXPLICIT_EOS], MutUntrackedOrigin],
                           replica: Int) raises:
     var end_of_stream = False
-    var e = Emitter(outComm, replica) # standard runtime: output communicator with explicit EOS
+    var e = Emitter(outComm, replica) # standard runtime output communicator (explicit EOS unless MOSTREAM_IMPLICIT_EOS)
     while (not end_of_stream):
-        var input = inComm[].pop(replica)
+        var input = receive(inComm, replica)
         if input.eos:
             end_of_stream = True
             outComm[].producer_finished(replica)

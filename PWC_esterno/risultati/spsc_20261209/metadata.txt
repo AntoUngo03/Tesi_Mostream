@@ -1,0 +1,11 @@
+date=2026-12-09T11:09:20+00:00
+host=xilinx
+mojo=Mojo 1.1.0 (8189361e)
+cpu=INTEL(R) XEON(R) GOLD 5512U
+nproc=56
+repeats=10 messages=16000000 capacities=64 1024 8192
+cpus core=2,3 smt=2,30
+33a011c8c71bcf312659d84ddf389e36a2c8461c7870e2d483defa6f29499429  PWC_esterno/bench_spsc_1x1.mojo
+cdb881027bd6b04ee13b5ce4c7d5d1f9595778039fec7c10d85d1f498988e7d5  PWC_esterno/spsc_queue_raw.mojo
+b17ee9d5fe0f180fb826dca660a47fcfb6d08bf39aad998ad824a507805bd986  PWC_esterno/pwc_channel.mojo
+0ede48e8fc01a7e6af8d456848a0abd6d49e7bf856f230b9c776e3ad05c67ba0  MoStream/SPSC_queue_fastflow.mojo

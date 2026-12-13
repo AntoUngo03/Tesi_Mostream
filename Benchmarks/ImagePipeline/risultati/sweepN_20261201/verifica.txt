@@ -1,0 +1,6 @@
+CHECK OK queue=vyukov runtime=std size=512x512 config=1-18-18-18-1 expected=300 emitted=300 received=300 wrong_checksum=0
+CHECK OK queue=vyukov runtime=std size=512x512 config=13-13-13-13-1 expected=3900 emitted=3900 received=3900 wrong_checksum=0
+CHECK OK queue=vyukov runtime=std size=512x512 config=11-11-11-11-1 expected=3300 emitted=3300 received=3300 wrong_checksum=0
+CHECK OK queue=rigtorp runtime=std size=512x512 config=1-18-18-18-1 expected=300 emitted=300 received=300 wrong_checksum=0
+CHECK OK queue=rigtorp runtime=std size=512x512 config=13-13-13-13-1 expected=3900 emitted=3900 received=3900 wrong_checksum=0
+CHECK OK queue=rigtorp runtime=std size=512x512 config=11-11-11-11-1 expected=3300 emitted=3300 received=3300 wrong_checksum=0

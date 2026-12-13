@@ -165,9 +165,12 @@ struct FastFlowSPSCQueue[T: Copyable & Deinitable](Movable):
         while cell[].full.load[ordering=Ordering.ACQUIRE]() != 0:
             pass
         cell[].data = Optional(item^)
+        # L'indice (privato del produttore) avanza PRIMA di pubblicare la cella: la
+        # store del flag è l'ultimo accesso alla coda. Se il messaggio è l'ultimo
+        # dello stream (EOS), il consumatore può distruggere la coda appena lo vede.
+        side[].advance()
         # RELEASE: il dato è visibile al consumatore prima del flag.
         cell[].full.store[ordering=Ordering.RELEASE](1)
-        side[].advance()
 
     # try_push (lato produttore): None se inserito, altrimenti restituisce l'elemento (coda piena).
     def try_push(mut self, var item: Self.T) -> Optional[Self.T]:
@@ -176,8 +179,8 @@ struct FastFlowSPSCQueue[T: Copyable & Deinitable](Movable):
         if cell[].full.load[ordering=Ordering.ACQUIRE]() != 0:
             return Optional(item^)
         cell[].data = Optional(item^)
-        cell[].full.store[ordering=Ordering.RELEASE](1)
         side[].advance()
+        cell[].full.store[ordering=Ordering.RELEASE](1)
         return None
 
     # pop bloccante (lato consumatore): aspetta che la cella corrente sia piena.
@@ -188,9 +191,9 @@ struct FastFlowSPSCQueue[T: Copyable & Deinitable](Movable):
         while cell[].full.load[ordering=Ordering.ACQUIRE]() == 0:
             pass
         var item = cell[].data.take()
+        side[].advance()
         # RELEASE: la cella torna vuota solo dopo che il dato è stato preso.
         cell[].full.store[ordering=Ordering.RELEASE](0)
-        side[].advance()
         return item^
 
     # try_pop (lato consumatore): l'elemento se c'è, altrimenti None (coda vuota).
@@ -200,8 +203,8 @@ struct FastFlowSPSCQueue[T: Copyable & Deinitable](Movable):
         if cell[].full.load[ordering=Ordering.ACQUIRE]() == 0:
             return None
         var item = cell[].data.take()
-        cell[].full.store[ordering=Ordering.RELEASE](0)
         side[].advance()
+        cell[].full.store[ordering=Ordering.RELEASE](0)
         return Optional(item^)
 
     # Capacità (numero di celle).   
